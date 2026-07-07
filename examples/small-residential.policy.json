@@ -1,0 +1,38 @@
+{
+  "jurisdiction": "Example City",
+  "permit_type": "residential-small-project",
+  "rules": [
+    {
+      "id": "site-plan-setbacks",
+      "title": "Site plan includes setback dimensions",
+      "severity": "high",
+      "required_terms": ["site plan", "setback"],
+      "minimum_evidence": 1,
+      "review_prompt": "Confirm that front, side, and rear setbacks are identified and cite the source."
+    },
+    {
+      "id": "floor-plan-egress",
+      "title": "Floor plan identifies bedroom egress",
+      "severity": "high",
+      "required_terms": ["egress", "bedroom"],
+      "minimum_evidence": 1,
+      "review_prompt": "Check whether every proposed bedroom has an egress path or egress window note."
+    },
+    {
+      "id": "stormwater-note",
+      "title": "Stormwater or drainage note is present",
+      "severity": "medium",
+      "required_terms": ["stormwater", "drainage"],
+      "minimum_evidence": 1,
+      "review_prompt": "Determine whether the packet includes a drainage or stormwater handling note."
+    }
+  ],
+  "human_gates": [
+    {
+      "id": "high-risk-missing-evidence",
+      "when": "severity:high status:missing_evidence",
+      "reason": "A reviewer must inspect missing high-risk evidence before issuing comments."
+    }
+  ]
+}
+

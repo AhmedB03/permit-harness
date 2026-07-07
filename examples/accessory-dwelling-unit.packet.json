@@ -1,0 +1,31 @@
+{
+  "project_name": "Maple Street ADU",
+  "jurisdiction": "Example City",
+  "permit_type": "residential-small-project",
+  "applicant": "Jamie Rivera",
+  "metadata": {
+    "parcel": "123-45-678",
+    "submitted_at": "2026-07-06"
+  },
+  "documents": [
+    {
+      "id": "A1",
+      "title": "Architectural Site Plan",
+      "tags": ["drawing", "site"],
+      "text": "Architectural site plan for a detached accessory dwelling unit. The plan calls out a 25 ft rear setback, 7 ft side setback, and 18 ft front setback. Contact applicant at jamie@example.com or 312-555-0100."
+    },
+    {
+      "id": "A2",
+      "title": "Floor Plan",
+      "tags": ["drawing", "floor"],
+      "text": "Floor plan includes one bedroom, one bathroom, and kitchen/living space. Bedroom window schedule lists compliant egress window dimensions."
+    },
+    {
+      "id": "C1",
+      "title": "Civil Notes",
+      "tags": ["civil"],
+      "text": "Drainage will be routed away from adjacent properties. Contractor to preserve existing swale during construction."
+    }
+  ]
+}
+
